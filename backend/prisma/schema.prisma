@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Meeting {
+  id        String   @id @default(uuid())
+  title     String?
+  createdAt DateTime @default(now())
+  status    String?
+  transcripts Transcript[]
+  analysis   AIAnalysis?
+}
+
+model Transcript {
+  id        String   @id @default(uuid())
+  meetingId String
+  speaker   String?
+  content   String
+  createdAt DateTime @default(now())
+
+  meeting Meeting @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+}
+
+model AIAnalysis {
+  id                 String   @id @default(uuid())
+  meetingId          String   @unique
+  notes              Json?
+  painPoints         Json?
+  objections         Json?
+  questions          Json?
+  closingSuggestion  String?
+  dealScore          Int?
+  createdAt          DateTime @default(now())
+
+  meeting Meeting @relation(fields: [meetingId], references: [id], onDelete: Cascade)
+}
