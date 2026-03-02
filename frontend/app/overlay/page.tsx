@@ -107,7 +107,7 @@ export default function Overlay() {
                         </div>
                     </>
                 ) : !transcript && (
-                    <div className="flex-1 flex flex-col items-center justify-center text-center space-y-4 py-12">
+                    <div className="flex-2 flex flex-col items-center justify-center text-center space-y-4 py-12">
                         <div className="w-12 h-12 rounded-full border-2 border-primary/20 border-t-primary animate-spin"></div>
                         <p className="text-slate-400 text-sm font-medium animate-pulse">
                             Connecting...

@@ -6,7 +6,7 @@ export default function Live() {
   const [activeMeetingId] = useState<string | null>(() => localStorage.getItem("activeMeetingId"))
 
   return (
-    <div className="p-10 space-y-6">
+    <div className="p-10 space-y-4">
       <h1 className="text-2xl font-bold">Live Copilot</h1>
       {activeMeetingId ? (
         <div className="space-y-3">

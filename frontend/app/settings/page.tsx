@@ -26,7 +26,7 @@ export default function Settings() {
   }, [autoOpenOverlay, preferredCapture])
 
   return (
-    <div className="p-10 space-y-6">
+    <div className="p-10 space-y-4">
       <h1 className="text-2xl font-bold">Settings</h1>
 
       <div className="space-y-4">

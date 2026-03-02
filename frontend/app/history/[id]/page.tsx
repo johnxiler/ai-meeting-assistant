@@ -53,7 +53,7 @@ export default function MeetingDetails() {
   }, [meetingId])
 
   return (
-    <div className="p-10 space-y-6">
+    <div className="p-10 space-y-5">
       <h1 className="text-2xl font-bold">Meeting Details</h1>
 
       <div className="grid grid-cols-2 gap-6">
